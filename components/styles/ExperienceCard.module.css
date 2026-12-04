@@ -7,6 +7,12 @@
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
 }
 
+.card:hover {
+  /*make the card pop out a bit and become bigger on hover*/
+  transform: scale(1.02);
+  transition: transform 0.2s ease-in-out;
+}
+
 .contentWrapper {
   display: flex;
   flex-direction: row;

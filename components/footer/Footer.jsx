@@ -36,7 +36,7 @@ const Footer = () => {
       <section>
         <p className={style.phone}>
           <Icon icon="mdi:phone" width="20" height="20" color="black" />
-          (+33) 06.82.63.88.39
+          (983) 456-2293
         </p>
       </section>
     </div>

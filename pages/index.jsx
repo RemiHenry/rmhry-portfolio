@@ -14,16 +14,17 @@ import nemaScreenshot from "../images/nema-screenshot.png";
 import listnScreenshot from "../images/listn-screenshot.png";
 import bleemeoScreenshot from "../images/bleemeo-screenshot.png";
 import epitechScreenshot from "../images/epitech-screenshot.png";
-import lallerSimpleScreenshot from "../images/laller-simple-screenshot.JPG";
 import picselliaLogo from "../images/picsellia-logo.svg";
 import nemaLogo from "../images/nema-logo.svg";
 import listnLogo from "../images/listn-logo.png";
 import bleemeoLogo from "../images/bleemeo-logo.png";
 import epitechLogo from "../images/epitech-logo.svg";
-import lallerSimpleLogo from "../images/laller-simple-logo.svg";
 import portfolioLogo from "../images/portfolio-logo.png";
 import portfolioScreenshot from "../images/portfolio-screenshot.png";
+import rareScreenshot from "../images/rare-screenshot.png";
+import winectoryScreenshot from "../images/winectory-screenshot.png";
 import csulbLogo from "../images/csulb-logo.svg";
+import duLogo from "../images/DU-logo.png";
 
 const janger = localFont({
   src: "../fonts/Janger.ttf",
@@ -147,7 +148,37 @@ export default function Home() {
   const projects = [
     {
       logo: portfolioLogo.src,
-      title: "Software Engineer & Designer",
+      title: "RARE.",
+      company: "Remi Henry",
+      date: "Nov 2026",
+      description:
+        "Designed and developed RARE., a full-stack e-commerce platform focused on reselling limited-edition streetwear and fashion items. Built with HTML, CSS, JavaScript, and Node.js, the application uses Express for the backend and MongoDB Atlas for database management. Deployed on Vercel, it includes product listings, user authentication, and a responsive design focused on providing a smooth shopping experience.",
+      tech: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Express",
+        "Node.js",
+        "MongoDB",
+        "Vercel",
+      ],
+      screenshot: rareScreenshot.src,
+      screenshotUrl: "https://rare-five.vercel.app",
+    },
+    {
+      logo: portfolioLogo.src,
+      title: "Winectory",
+      company: "Remi Henry",
+      date: "May 2026",
+      description:
+        "Designed and developed Winectory, a wine journal application that allows users to record, organize, and keep track of their wine experiences. Focused on creating a modern and user-friendly interface using a dark red, black, and white color palette. The design includes an intuitive layout, accessible features, and a glassmorphism-inspired interface to make managing and documenting wine collections simple and enjoyable.",
+      tech: ["Next.js", "Typescript", "Vercel"],
+      screenshot: winectoryScreenshot.src,
+      screenshotUrl: "https://winectory.vercel.app",
+    },
+    {
+      logo: portfolioLogo.src,
+      title: "Portfolio Website",
       company: "Remi Henry",
       date: "Jun 2025",
       description:
@@ -166,16 +197,6 @@ export default function Home() {
       tech: ["Svelte", "Figma", "Rust", "WebAssembly"],
       screenshot: nemaScreenshot.src,
       screenshotUrl: "https://nemastudio.app",
-    },
-    {
-      logo: lallerSimpleLogo.src,
-      title: "Freelance Web Developer",
-      company: "L'aller Simple",
-      date: "2023",
-      description:
-        "I designed, developed, and deployed a website for L'aller Simple, a rural holiday cottage. Starting with mockups in Figma, I built a responsive front-end featuring an online booking system. The site also serves as a landing page to highlight the cottage’s charm. This project showcases my ability to deliver an end-to-end web solution that balances usability and design.",
-      tech: ["Next JS", "Figma"],
-      screenshot: lallerSimpleScreenshot.src,
     },
   ];
 
@@ -228,7 +249,7 @@ export default function Home() {
             </a>
             <p className={style.phone}>
               <Icon icon="mdi:phone" width="20" height="20" color="white" />
-              (+33) 06.82.63.88.39
+              (983) 456-2293
             </p>
             <div className={style.socialIcons}>
               <Link
@@ -264,25 +285,42 @@ export default function Home() {
 
           <div className={style.content}>
             <p className={style.description}>
-              👋 Hi, I&apos;m Rémi Henry — a passionate Software Engineer and
-              UI/UX Designer with a Master&apos;s in Information Technology from
-              EPITECH and international experience from California State
-              University, Long Beach.
+              👋 Hi, I&apos;m Rémi Henry — a Software Engineer and UI/UX
+              Designer passionate about technology, web development, and design.
               <br />
               <br />
-              With a strong foundation in front-end development and a keen eye
-              for design, I specialize in building modern, user-focused web
-              applications. Over the past few years, I&apos;ve worked with
-              companies like Picsellia, Nema Studio, and Bleemeo, where I
-              contributed to projects involving cutting-edge technologies like
-              React, VueJS, Svelte, and WebAssembly.
+              I hold a Master&apos;s degree in Information Technology from
+              EPITECH and am currently pursuing a second Master&apos;s degree in
+              Web Design and Development at the University of Denver. I also had
+              the opportunity to study at California State University, Long
+              Beach, gaining valuable international experience.
               <br />
               <br />
-              Currently open to new opportunities, particularly in roles that
-              combine tech, product thinking, and design — including VIE
-              positions abroad. Let&apos;s build something meaningful together.
+              With professional experience at companies like Picsellia, Listn,
+              and Bleemeo, I&apos;ve worked on a variety of web and mobile
+              projects, focusing on building modern applications and improving
+              user experiences. My experience includes technologies such as
+              React, Vue.js, Svelte, JavaScript, and WebAssembly.
+              <br />
+              <br />
+              I enjoy combining development and design to create clean,
+              functional, and user-friendly digital experiences. I&apos;m always
+              interested in learning new technologies, taking on new challenges,
+              and working on projects that bring creative ideas to life.
+              <br />
+              <br />
+              Currently open to new opportunities and collaborations. Let&apos;s
+              build something meaningful together!
             </p>
-
+          </div>
+        </div>
+      </div>
+      <div className={style.education}>
+        <h1 className={`${janger.className} ${style["education-title"]}`}>
+          Education
+        </h1>
+        <div className={style.educationWrapper}>
+          <div className={style.content}>
             <div className={style.gpaGrid}>
               <div className={style.gpaCard}>
                 <img
@@ -292,7 +330,7 @@ export default function Home() {
                 />
                 <div className={style.gpaCardHeader}>
                   <h3>EPITECH</h3>
-                  <p>Master in IT</p>
+                  <p>Master in Information Technology</p>
                 </div>
                 <div className={style.gpa}>
                   <h2>3.3</h2>
@@ -306,8 +344,30 @@ export default function Home() {
                   className={style.logo}
                 />
                 <div className={style.gpaCardHeader}>
-                  <h3>CSU Long Beach</h3>
-                  <p>Exchange</p>
+                  <h3>California State University Long Beach</h3>
+                  <p>International Academic Exchange</p>
+                </div>
+                <div className={style.gpa}>
+                  <h2>4.0</h2>
+                  <p>GPA</p>
+                </div>
+              </div>
+              <div className={style.gpaCard}>
+                <img src={duLogo.src} alt="DU logo" className={style.logo} />
+                <div className={style.gpaCardHeader}>
+                  <h3>University of Denver</h3>
+                  <p>Master in Web Design and Development</p>
+                </div>
+                <div className={style.gpa}>
+                  <h2>4.0</h2>
+                  <p>GPA</p>
+                </div>
+              </div>
+              <div className={style.gpaCard}>
+                <img src={duLogo.src} alt="DU logo" className={style.logo} />
+                <div className={style.gpaCardHeader}>
+                  <h3>University of Denver</h3>
+                  <p>Certificate in Software Design and Programming</p>
                 </div>
                 <div className={style.gpa}>
                   <h2>4.0</h2>
@@ -315,11 +375,20 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+      <div className={style.achievements}>
+        <h1 className={`${janger.className} ${style["achievements-title"]}`}>
+          Achievements
+        </h1>
+        <div className={style.achievementsWrapper}>
+          <div className={style.content}>
             <div className={style.achievementsGrid}>
               <div className={style.achievementCard}>
                 🏆
                 <div className={style.achievementCardHeader}>
-                  <h3>Epitech Toulouse</h3>
+                  <h3>EPITECH Toulouse</h3>
                   <p>Best Innovative Project</p>
                 </div>
                 <div className={style.achievement}>
@@ -330,7 +399,7 @@ export default function Home() {
               <div className={style.achievementCard}>
                 🏆
                 <div className={style.achievementCardHeader}>
-                  <h3>Epitech France</h3>
+                  <h3>EPITECH France</h3>
                   <p>Best Innovative Project (17 campuses)</p>
                 </div>
                 <div className={style.achievement}>
@@ -342,10 +411,9 @@ export default function Home() {
           </div>
         </div>
       </div>
-
       <div id="experiences" className={style.experiences}>
         <h1 className={`${janger.className} ${style["experiences-title"]}`}>
-          Experiences
+          Professional Experience
         </h1>
         <div className={style.content}>
           {experiences.map((exp, i) => (
